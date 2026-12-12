@@ -1,9 +1,343 @@
 {
   "generatedAt": null,
-  "jiraGeneratedAt": "2026-12-11T15:45:31.599Z",
+  "jiraGeneratedAt": "2026-12-12T07:55:26.635Z",
   "_nota": "Repositorio publico: sem dados pessoais. Apenas Jira, preenchido pelo GitHub Action.",
   "jira": {
     "active": [
+      {
+        "id": "56438",
+        "key": "OE-834",
+        "fields": {
+          "summary": "[BE-1] Deliver ADR 11.11.3 (message storage) for the Middle Mile chat",
+          "customfield_10028": 3,
+          "issuetype": {
+            "self": "https://shippify.atlassian.net/rest/api/3/issuetype/10013",
+            "id": "10013",
+            "description": "Uma parte pequena e distinta do trabalho.",
+            "iconUrl": "https://shippify.atlassian.net/rest/api/2/universal_avatar/view/type/issuetype/avatar/10318?size=medium",
+            "name": "Tarefa",
+            "subtask": false,
+            "avatarId": 10318,
+            "hierarchyLevel": 0
+          },
+          "parent": {
+            "id": "50601",
+            "key": "OE-127",
+            "self": "https://shippify.atlassian.net/rest/api/3/issue/50601",
+            "fields": {
+              "summary": "[MM F3] Control Tower",
+              "status": {
+                "self": "https://shippify.atlassian.net/rest/api/3/status/10013",
+                "description": "",
+                "iconUrl": "https://shippify.atlassian.net/",
+                "name": "Tarefas pendentes",
+                "id": "10013",
+                "statusCategory": {
+                  "self": "https://shippify.atlassian.net/rest/api/3/statuscategory/2",
+                  "id": 2,
+                  "key": "new",
+                  "colorName": "blue-gray",
+                  "name": "Itens Pendentes"
+                }
+              },
+              "priority": {
+                "self": "https://shippify.atlassian.net/rest/api/3/priority/1",
+                "iconUrl": "https://shippify.atlassian.net/images/icons/priorities/highest_new.svg",
+                "name": "Highest",
+                "id": "1"
+              },
+              "issuetype": {
+                "self": "https://shippify.atlassian.net/rest/api/3/issuetype/10000",
+                "id": "10000",
+                "description": "Uma coleção de bugs, histórias e tarefas.",
+                "iconUrl": "https://shippify.atlassian.net/images/icons/issuetypes/epic.svg",
+                "name": "Epic",
+                "subtask": false,
+                "hierarchyLevel": 1
+              }
+            }
+          },
+          "customfield_10546": null,
+          "customfield_10548": 3,
+          "duedate": null,
+          "customfield_10020": [
+            {
+              "id": 1464,
+              "name": "Sprint 15",
+              "state": "active",
+              "boardId": 474,
+              "goal": "Main focus: get the Trip Planner ADRs approved and ship the Sprint 14 carryover to production after the freeze.\n\nSprint Goal:\n1 - [Trip Planner] ADR-9 EmiteAI and trip step model (OE-831) approved.\n2 - [Trip Planner] Planner home and data contract closed on fixtures (OE-821, OE-822).\n3 - [Trip Planner] Trip detail shell (OE-823) and Top tabs in UIKIT v2 (OE-856).\n4 - Sprint 14 carryover in production from 07/12: 22 pts waiting for deploy + 10.5 pts in code review.\n5 - [Control Tower] Rotogram data model in production after ADR-8 (OE-813); driver chat closed after ADR-10.\n6 - [Monitor MM] Driver and vehicle assignment (OE-355, 356, 357, 361 and OE-694) only after ADR-5 acceptance on 02/12.\n\nOther fronts:\n7 - [Tech Support] OE-855, OE-857, OE-824, OE-591.\n\nWatch points:\n📌 Monthly Tech Meeting and Retrospective this sprint. Roger has 3 ADR reviews due on 04/12.\n⚠️ Freeze until 06/12, no production deploys.\n⚠️ Holidays: no national holiday in Brazil or Ecuador. Quito local holiday moved to Monday 07/12.",
+              "startDate": "2026-12-01T22:30:00.000Z",
+              "endDate": "2026-12-15T22:30:00.000Z"
+            },
+            {
+              "id": 1460,
+              "name": "Sprint 14",
+              "state": "closed",
+              "boardId": 474,
+              "goal": "Sprint Goal:\n🎯 Focus: kick off the Middle Mile Trip Planner, frontend first.\n\n1 - [Trip Planner] Planner home (mock data): trip queues and what each trip is missing.\n2 - [Trip Planner] Trip step model and read contract defined (ADR).\n3 - [Trip Documents] EMITEAI: Amazon manifest vs. inbound trips decision (ADR review).\n4 - [Driver Chat] Message storage ADR, operator access policy and driver app flow review.\n5 - [Control Tower] KPI cards auto-refresh, persistent pagination and translated alert labels.\n6 - [Observability] New Relic → OpenTelemetry review in the web panel, with SRG.\n7 - [Support] Shipper parking refunds as compensation fee (not billed to clients) + support slot.\n8 - [CARRY-OVER] Operation Type filter, import date fallback, UIKIT lint/CI and XVC2 route fix.\n\n⚠️ Holiday: 20/11 (Brasil and Ecuador).\n⚠️ Planned absence: Raphael on Thursday 19/11.",
+              "startDate": "2026-11-17T22:00:00.000Z",
+              "endDate": "2026-12-01T23:00:00.000Z",
+              "completeDate": "2026-12-01T20:09:57.371Z"
+            }
+          ],
+          "assignee": {
+            "self": "https://shippify.atlassian.net/rest/api/3/user?accountId=712020%3Ad4f96918-6726-4cc8-b3df-143ed4028267",
+            "accountId": "712020:d4f96918-6726-4cc8-b3df-143ed4028267",
+            "emailAddress": "robson.dias@shippify.co",
+            "avatarUrls": {
+              "48x48": "https://secure.gravatar.com/avatar/791accfab122302e30c02d87cf1cf1cf?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRJ-0.png",
+              "24x24": "https://secure.gravatar.com/avatar/791accfab122302e30c02d87cf1cf1cf?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRJ-0.png",
+              "16x16": "https://secure.gravatar.com/avatar/791accfab122302e30c02d87cf1cf1cf?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRJ-0.png",
+              "32x32": "https://secure.gravatar.com/avatar/791accfab122302e30c02d87cf1cf1cf?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRJ-0.png"
+            },
+            "displayName": "Robson Dias Santana Junior",
+            "active": true,
+            "timeZone": "America/Sao_Paulo",
+            "accountType": "atlassian"
+          },
+          "priority": {
+            "self": "https://shippify.atlassian.net/rest/api/3/priority/3",
+            "iconUrl": "https://shippify.atlassian.net/images/icons/priorities/medium_new.svg",
+            "name": "Medium",
+            "id": "3"
+          },
+          "status": {
+            "self": "https://shippify.atlassian.net/rest/api/3/status/10675",
+            "description": "",
+            "iconUrl": "https://shippify.atlassian.net/",
+            "name": "CODE REVIEW APPROVED",
+            "id": "10675",
+            "statusCategory": {
+              "self": "https://shippify.atlassian.net/rest/api/3/statuscategory/4",
+              "id": 4,
+              "key": "indeterminate",
+              "colorName": "yellow",
+              "name": "Em andamento"
+            }
+          }
+        },
+        "_rejCode": 0,
+        "_rejQA": 0,
+        "_touchQA": false,
+        "_touchCR": true
+      },
+      {
+        "id": "53704",
+        "key": "OE-454",
+        "fields": {
+          "summary": "[F2B] Analyze existing dialogs library & MFE, document classes to migrate",
+          "customfield_10028": 3,
+          "issuetype": {
+            "self": "https://shippify.atlassian.net/rest/api/3/issuetype/10013",
+            "id": "10013",
+            "description": "Uma parte pequena e distinta do trabalho.",
+            "iconUrl": "https://shippify.atlassian.net/rest/api/2/universal_avatar/view/type/issuetype/avatar/10318?size=medium",
+            "name": "Tarefa",
+            "subtask": false,
+            "avatarId": 10318,
+            "hierarchyLevel": 0
+          },
+          "parent": {
+            "id": "53690",
+            "key": "OE-440",
+            "self": "https://shippify.atlassian.net/rest/api/3/issue/53690",
+            "fields": {
+              "summary": "New UIKIT aligned to the new Design System",
+              "status": {
+                "self": "https://shippify.atlassian.net/rest/api/3/status/10013",
+                "description": "",
+                "iconUrl": "https://shippify.atlassian.net/",
+                "name": "Tarefas pendentes",
+                "id": "10013",
+                "statusCategory": {
+                  "self": "https://shippify.atlassian.net/rest/api/3/statuscategory/2",
+                  "id": 2,
+                  "key": "new",
+                  "colorName": "blue-gray",
+                  "name": "Itens Pendentes"
+                }
+              },
+              "priority": {
+                "self": "https://shippify.atlassian.net/rest/api/3/priority/3",
+                "iconUrl": "https://shippify.atlassian.net/images/icons/priorities/medium_new.svg",
+                "name": "Medium",
+                "id": "3"
+              },
+              "issuetype": {
+                "self": "https://shippify.atlassian.net/rest/api/3/issuetype/10000",
+                "id": "10000",
+                "description": "Uma coleção de bugs, histórias e tarefas.",
+                "iconUrl": "https://shippify.atlassian.net/images/icons/issuetypes/epic.svg",
+                "name": "Epic",
+                "subtask": false,
+                "hierarchyLevel": 1
+              }
+            }
+          },
+          "customfield_10546": null,
+          "customfield_10548": 3,
+          "duedate": null,
+          "customfield_10020": [
+            {
+              "id": 1464,
+              "name": "Sprint 15",
+              "state": "active",
+              "boardId": 474,
+              "goal": "Main focus: get the Trip Planner ADRs approved and ship the Sprint 14 carryover to production after the freeze.\n\nSprint Goal:\n1 - [Trip Planner] ADR-9 EmiteAI and trip step model (OE-831) approved.\n2 - [Trip Planner] Planner home and data contract closed on fixtures (OE-821, OE-822).\n3 - [Trip Planner] Trip detail shell (OE-823) and Top tabs in UIKIT v2 (OE-856).\n4 - Sprint 14 carryover in production from 07/12: 22 pts waiting for deploy + 10.5 pts in code review.\n5 - [Control Tower] Rotogram data model in production after ADR-8 (OE-813); driver chat closed after ADR-10.\n6 - [Monitor MM] Driver and vehicle assignment (OE-355, 356, 357, 361 and OE-694) only after ADR-5 acceptance on 02/12.\n\nOther fronts:\n7 - [Tech Support] OE-855, OE-857, OE-824, OE-591.\n\nWatch points:\n📌 Monthly Tech Meeting and Retrospective this sprint. Roger has 3 ADR reviews due on 04/12.\n⚠️ Freeze until 06/12, no production deploys.\n⚠️ Holidays: no national holiday in Brazil or Ecuador. Quito local holiday moved to Monday 07/12.",
+              "startDate": "2026-12-01T22:30:00.000Z",
+              "endDate": "2026-12-15T22:30:00.000Z"
+            }
+          ],
+          "assignee": {
+            "self": "https://shippify.atlassian.net/rest/api/3/user?accountId=712020%3A44503dcc-c0a5-4359-b7ae-725d0eb06f85",
+            "accountId": "712020:44503dcc-c0a5-4359-b7ae-725d0eb06f85",
+            "emailAddress": "guilherme.santos@shippify.co",
+            "avatarUrls": {
+              "48x48": "https://secure.gravatar.com/avatar/096543257fabc22fef410d94d96013dc?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FGS-5.png",
+              "24x24": "https://secure.gravatar.com/avatar/096543257fabc22fef410d94d96013dc?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FGS-5.png",
+              "16x16": "https://secure.gravatar.com/avatar/096543257fabc22fef410d94d96013dc?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FGS-5.png",
+              "32x32": "https://secure.gravatar.com/avatar/096543257fabc22fef410d94d96013dc?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FGS-5.png"
+            },
+            "displayName": "Guilherme Macedo Bento Santos",
+            "active": true,
+            "timeZone": "America/New_York",
+            "accountType": "atlassian"
+          },
+          "priority": {
+            "self": "https://shippify.atlassian.net/rest/api/3/priority/3",
+            "iconUrl": "https://shippify.atlassian.net/images/icons/priorities/medium_new.svg",
+            "name": "Medium",
+            "id": "3"
+          },
+          "status": {
+            "self": "https://shippify.atlassian.net/rest/api/3/status/10565",
+            "description": "",
+            "iconUrl": "https://shippify.atlassian.net/",
+            "name": "CODE REVIEW",
+            "id": "10565",
+            "statusCategory": {
+              "self": "https://shippify.atlassian.net/rest/api/3/statuscategory/4",
+              "id": 4,
+              "key": "indeterminate",
+              "colorName": "yellow",
+              "name": "Em andamento"
+            }
+          }
+        },
+        "_rejCode": 0,
+        "_rejQA": 0,
+        "_touchQA": false,
+        "_touchCR": true
+      },
+      {
+        "id": "56602",
+        "key": "OE-856",
+        "fields": {
+          "summary": "Move the Figma \"Header/Top tabs\" component to UIKIT v2 and use it in the Dash top bar",
+          "customfield_10028": 2,
+          "issuetype": {
+            "self": "https://shippify.atlassian.net/rest/api/3/issuetype/10013",
+            "id": "10013",
+            "description": "Uma parte pequena e distinta do trabalho.",
+            "iconUrl": "https://shippify.atlassian.net/rest/api/2/universal_avatar/view/type/issuetype/avatar/10318?size=medium",
+            "name": "Tarefa",
+            "subtask": false,
+            "avatarId": 10318,
+            "hierarchyLevel": 0
+          },
+          "parent": {
+            "id": "53690",
+            "key": "OE-440",
+            "self": "https://shippify.atlassian.net/rest/api/3/issue/53690",
+            "fields": {
+              "summary": "New UIKIT aligned to the new Design System",
+              "status": {
+                "self": "https://shippify.atlassian.net/rest/api/3/status/10013",
+                "description": "",
+                "iconUrl": "https://shippify.atlassian.net/",
+                "name": "Tarefas pendentes",
+                "id": "10013",
+                "statusCategory": {
+                  "self": "https://shippify.atlassian.net/rest/api/3/statuscategory/2",
+                  "id": 2,
+                  "key": "new",
+                  "colorName": "blue-gray",
+                  "name": "Itens Pendentes"
+                }
+              },
+              "priority": {
+                "self": "https://shippify.atlassian.net/rest/api/3/priority/3",
+                "iconUrl": "https://shippify.atlassian.net/images/icons/priorities/medium_new.svg",
+                "name": "Medium",
+                "id": "3"
+              },
+              "issuetype": {
+                "self": "https://shippify.atlassian.net/rest/api/3/issuetype/10000",
+                "id": "10000",
+                "description": "Uma coleção de bugs, histórias e tarefas.",
+                "iconUrl": "https://shippify.atlassian.net/images/icons/issuetypes/epic.svg",
+                "name": "Epic",
+                "subtask": false,
+                "hierarchyLevel": 1
+              }
+            }
+          },
+          "customfield_10546": 1,
+          "customfield_10548": 1,
+          "duedate": null,
+          "customfield_10020": [
+            {
+              "id": 1464,
+              "name": "Sprint 15",
+              "state": "active",
+              "boardId": 474,
+              "goal": "Main focus: get the Trip Planner ADRs approved and ship the Sprint 14 carryover to production after the freeze.\n\nSprint Goal:\n1 - [Trip Planner] ADR-9 EmiteAI and trip step model (OE-831) approved.\n2 - [Trip Planner] Planner home and data contract closed on fixtures (OE-821, OE-822).\n3 - [Trip Planner] Trip detail shell (OE-823) and Top tabs in UIKIT v2 (OE-856).\n4 - Sprint 14 carryover in production from 07/12: 22 pts waiting for deploy + 10.5 pts in code review.\n5 - [Control Tower] Rotogram data model in production after ADR-8 (OE-813); driver chat closed after ADR-10.\n6 - [Monitor MM] Driver and vehicle assignment (OE-355, 356, 357, 361 and OE-694) only after ADR-5 acceptance on 02/12.\n\nOther fronts:\n7 - [Tech Support] OE-855, OE-857, OE-824, OE-591.\n\nWatch points:\n📌 Monthly Tech Meeting and Retrospective this sprint. Roger has 3 ADR reviews due on 04/12.\n⚠️ Freeze until 06/12, no production deploys.\n⚠️ Holidays: no national holiday in Brazil or Ecuador. Quito local holiday moved to Monday 07/12.",
+              "startDate": "2026-12-01T22:30:00.000Z",
+              "endDate": "2026-12-15T22:30:00.000Z"
+            }
+          ],
+          "assignee": {
+            "self": "https://shippify.atlassian.net/rest/api/3/user?accountId=712020%3Ad4f96918-6726-4cc8-b3df-143ed4028267",
+            "accountId": "712020:d4f96918-6726-4cc8-b3df-143ed4028267",
+            "emailAddress": "robson.dias@shippify.co",
+            "avatarUrls": {
+              "48x48": "https://secure.gravatar.com/avatar/791accfab122302e30c02d87cf1cf1cf?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRJ-0.png",
+              "24x24": "https://secure.gravatar.com/avatar/791accfab122302e30c02d87cf1cf1cf?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRJ-0.png",
+              "16x16": "https://secure.gravatar.com/avatar/791accfab122302e30c02d87cf1cf1cf?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRJ-0.png",
+              "32x32": "https://secure.gravatar.com/avatar/791accfab122302e30c02d87cf1cf1cf?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRJ-0.png"
+            },
+            "displayName": "Robson Dias Santana Junior",
+            "active": true,
+            "timeZone": "America/Sao_Paulo",
+            "accountType": "atlassian"
+          },
+          "priority": {
+            "self": "https://shippify.atlassian.net/rest/api/3/priority/3",
+            "iconUrl": "https://shippify.atlassian.net/images/icons/priorities/medium_new.svg",
+            "name": "Medium",
+            "id": "3"
+          },
+          "status": {
+            "self": "https://shippify.atlassian.net/rest/api/3/status/10567",
+            "description": "",
+            "iconUrl": "https://shippify.atlassian.net/",
+            "name": "APPROVED BY QA",
+            "id": "10567",
+            "statusCategory": {
+              "self": "https://shippify.atlassian.net/rest/api/3/statuscategory/4",
+              "id": 4,
+              "key": "indeterminate",
+              "colorName": "yellow",
+              "name": "Em andamento"
+            }
+          }
+        },
+        "_rejCode": 1,
+        "_rejQA": 0,
+        "_touchQA": true,
+        "_touchCR": true
+      },
       {
         "id": "56603",
         "key": "OE-857",
@@ -72,18 +406,18 @@
             }
           ],
           "assignee": {
-            "self": "https://shippify.atlassian.net/rest/api/3/user?accountId=629914491648f20069636052",
-            "accountId": "629914491648f20069636052",
-            "emailAddress": "jaime.pizarro@shippify.co",
+            "self": "https://shippify.atlassian.net/rest/api/3/user?accountId=712020%3Ad4f96918-6726-4cc8-b3df-143ed4028267",
+            "accountId": "712020:d4f96918-6726-4cc8-b3df-143ed4028267",
+            "emailAddress": "robson.dias@shippify.co",
             "avatarUrls": {
-              "48x48": "https://secure.gravatar.com/avatar/4278e93ac939efd51f568971388d2932?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FJP-3.png",
-              "24x24": "https://secure.gravatar.com/avatar/4278e93ac939efd51f568971388d2932?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FJP-3.png",
-              "16x16": "https://secure.gravatar.com/avatar/4278e93ac939efd51f568971388d2932?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FJP-3.png",
-              "32x32": "https://secure.gravatar.com/avatar/4278e93ac939efd51f568971388d2932?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FJP-3.png"
+              "48x48": "https://secure.gravatar.com/avatar/791accfab122302e30c02d87cf1cf1cf?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRJ-0.png",
+              "24x24": "https://secure.gravatar.com/avatar/791accfab122302e30c02d87cf1cf1cf?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRJ-0.png",
+              "16x16": "https://secure.gravatar.com/avatar/791accfab122302e30c02d87cf1cf1cf?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRJ-0.png",
+              "32x32": "https://secure.gravatar.com/avatar/791accfab122302e30c02d87cf1cf1cf?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRJ-0.png"
             },
-            "displayName": "Jaime Pizarro",
+            "displayName": "Robson Dias Santana Junior",
             "active": true,
-            "timeZone": "America/New_York",
+            "timeZone": "America/Sao_Paulo",
             "accountType": "atlassian"
           },
           "priority": {
@@ -192,114 +526,6 @@
             "displayName": "Robson Dias Santana Junior",
             "active": true,
             "timeZone": "America/Sao_Paulo",
-            "accountType": "atlassian"
-          },
-          "priority": {
-            "self": "https://shippify.atlassian.net/rest/api/3/priority/3",
-            "iconUrl": "https://shippify.atlassian.net/images/icons/priorities/medium_new.svg",
-            "name": "Medium",
-            "id": "3"
-          },
-          "status": {
-            "self": "https://shippify.atlassian.net/rest/api/3/status/10565",
-            "description": "",
-            "iconUrl": "https://shippify.atlassian.net/",
-            "name": "CODE REVIEW",
-            "id": "10565",
-            "statusCategory": {
-              "self": "https://shippify.atlassian.net/rest/api/3/statuscategory/4",
-              "id": 4,
-              "key": "indeterminate",
-              "colorName": "yellow",
-              "name": "Em andamento"
-            }
-          }
-        },
-        "_rejCode": 0,
-        "_rejQA": 0,
-        "_touchQA": false,
-        "_touchCR": true
-      },
-      {
-        "id": "53704",
-        "key": "OE-454",
-        "fields": {
-          "summary": "[F2B] Analyze existing dialogs library & MFE, document classes to migrate",
-          "customfield_10028": 3,
-          "issuetype": {
-            "self": "https://shippify.atlassian.net/rest/api/3/issuetype/10013",
-            "id": "10013",
-            "description": "Uma parte pequena e distinta do trabalho.",
-            "iconUrl": "https://shippify.atlassian.net/rest/api/2/universal_avatar/view/type/issuetype/avatar/10318?size=medium",
-            "name": "Tarefa",
-            "subtask": false,
-            "avatarId": 10318,
-            "hierarchyLevel": 0
-          },
-          "parent": {
-            "id": "53690",
-            "key": "OE-440",
-            "self": "https://shippify.atlassian.net/rest/api/3/issue/53690",
-            "fields": {
-              "summary": "New UIKIT aligned to the new Design System",
-              "status": {
-                "self": "https://shippify.atlassian.net/rest/api/3/status/10013",
-                "description": "",
-                "iconUrl": "https://shippify.atlassian.net/",
-                "name": "Tarefas pendentes",
-                "id": "10013",
-                "statusCategory": {
-                  "self": "https://shippify.atlassian.net/rest/api/3/statuscategory/2",
-                  "id": 2,
-                  "key": "new",
-                  "colorName": "blue-gray",
-                  "name": "Itens Pendentes"
-                }
-              },
-              "priority": {
-                "self": "https://shippify.atlassian.net/rest/api/3/priority/3",
-                "iconUrl": "https://shippify.atlassian.net/images/icons/priorities/medium_new.svg",
-                "name": "Medium",
-                "id": "3"
-              },
-              "issuetype": {
-                "self": "https://shippify.atlassian.net/rest/api/3/issuetype/10000",
-                "id": "10000",
-                "description": "Uma coleção de bugs, histórias e tarefas.",
-                "iconUrl": "https://shippify.atlassian.net/images/icons/issuetypes/epic.svg",
-                "name": "Epic",
-                "subtask": false,
-                "hierarchyLevel": 1
-              }
-            }
-          },
-          "customfield_10546": null,
-          "customfield_10548": 3,
-          "duedate": null,
-          "customfield_10020": [
-            {
-              "id": 1464,
-              "name": "Sprint 15",
-              "state": "active",
-              "boardId": 474,
-              "goal": "Main focus: get the Trip Planner ADRs approved and ship the Sprint 14 carryover to production after the freeze.\n\nSprint Goal:\n1 - [Trip Planner] ADR-9 EmiteAI and trip step model (OE-831) approved.\n2 - [Trip Planner] Planner home and data contract closed on fixtures (OE-821, OE-822).\n3 - [Trip Planner] Trip detail shell (OE-823) and Top tabs in UIKIT v2 (OE-856).\n4 - Sprint 14 carryover in production from 07/12: 22 pts waiting for deploy + 10.5 pts in code review.\n5 - [Control Tower] Rotogram data model in production after ADR-8 (OE-813); driver chat closed after ADR-10.\n6 - [Monitor MM] Driver and vehicle assignment (OE-355, 356, 357, 361 and OE-694) only after ADR-5 acceptance on 02/12.\n\nOther fronts:\n7 - [Tech Support] OE-855, OE-857, OE-824, OE-591.\n\nWatch points:\n📌 Monthly Tech Meeting and Retrospective this sprint. Roger has 3 ADR reviews due on 04/12.\n⚠️ Freeze until 06/12, no production deploys.\n⚠️ Holidays: no national holiday in Brazil or Ecuador. Quito local holiday moved to Monday 07/12.",
-              "startDate": "2026-12-01T22:30:00.000Z",
-              "endDate": "2026-12-15T22:30:00.000Z"
-            }
-          ],
-          "assignee": {
-            "self": "https://shippify.atlassian.net/rest/api/3/user?accountId=712020%3A44503dcc-c0a5-4359-b7ae-725d0eb06f85",
-            "accountId": "712020:44503dcc-c0a5-4359-b7ae-725d0eb06f85",
-            "emailAddress": "guilherme.santos@shippify.co",
-            "avatarUrls": {
-              "48x48": "https://secure.gravatar.com/avatar/096543257fabc22fef410d94d96013dc?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FGS-5.png",
-              "24x24": "https://secure.gravatar.com/avatar/096543257fabc22fef410d94d96013dc?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FGS-5.png",
-              "16x16": "https://secure.gravatar.com/avatar/096543257fabc22fef410d94d96013dc?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FGS-5.png",
-              "32x32": "https://secure.gravatar.com/avatar/096543257fabc22fef410d94d96013dc?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FGS-5.png"
-            },
-            "displayName": "Guilherme Macedo Bento Santos",
-            "active": true,
-            "timeZone": "America/New_York",
             "accountType": "atlassian"
           },
           "priority": {
@@ -1095,232 +1321,6 @@
         "_touchCR": true
       },
       {
-        "id": "56602",
-        "key": "OE-856",
-        "fields": {
-          "summary": "Move the Figma \"Header/Top tabs\" component to UIKIT v2 and use it in the Dash top bar",
-          "customfield_10028": 2,
-          "issuetype": {
-            "self": "https://shippify.atlassian.net/rest/api/3/issuetype/10013",
-            "id": "10013",
-            "description": "Uma parte pequena e distinta do trabalho.",
-            "iconUrl": "https://shippify.atlassian.net/rest/api/2/universal_avatar/view/type/issuetype/avatar/10318?size=medium",
-            "name": "Tarefa",
-            "subtask": false,
-            "avatarId": 10318,
-            "hierarchyLevel": 0
-          },
-          "parent": {
-            "id": "53690",
-            "key": "OE-440",
-            "self": "https://shippify.atlassian.net/rest/api/3/issue/53690",
-            "fields": {
-              "summary": "New UIKIT aligned to the new Design System",
-              "status": {
-                "self": "https://shippify.atlassian.net/rest/api/3/status/10013",
-                "description": "",
-                "iconUrl": "https://shippify.atlassian.net/",
-                "name": "Tarefas pendentes",
-                "id": "10013",
-                "statusCategory": {
-                  "self": "https://shippify.atlassian.net/rest/api/3/statuscategory/2",
-                  "id": 2,
-                  "key": "new",
-                  "colorName": "blue-gray",
-                  "name": "Itens Pendentes"
-                }
-              },
-              "priority": {
-                "self": "https://shippify.atlassian.net/rest/api/3/priority/3",
-                "iconUrl": "https://shippify.atlassian.net/images/icons/priorities/medium_new.svg",
-                "name": "Medium",
-                "id": "3"
-              },
-              "issuetype": {
-                "self": "https://shippify.atlassian.net/rest/api/3/issuetype/10000",
-                "id": "10000",
-                "description": "Uma coleção de bugs, histórias e tarefas.",
-                "iconUrl": "https://shippify.atlassian.net/images/icons/issuetypes/epic.svg",
-                "name": "Epic",
-                "subtask": false,
-                "hierarchyLevel": 1
-              }
-            }
-          },
-          "customfield_10546": 1,
-          "customfield_10548": 1,
-          "duedate": null,
-          "customfield_10020": [
-            {
-              "id": 1464,
-              "name": "Sprint 15",
-              "state": "active",
-              "boardId": 474,
-              "goal": "Main focus: get the Trip Planner ADRs approved and ship the Sprint 14 carryover to production after the freeze.\n\nSprint Goal:\n1 - [Trip Planner] ADR-9 EmiteAI and trip step model (OE-831) approved.\n2 - [Trip Planner] Planner home and data contract closed on fixtures (OE-821, OE-822).\n3 - [Trip Planner] Trip detail shell (OE-823) and Top tabs in UIKIT v2 (OE-856).\n4 - Sprint 14 carryover in production from 07/12: 22 pts waiting for deploy + 10.5 pts in code review.\n5 - [Control Tower] Rotogram data model in production after ADR-8 (OE-813); driver chat closed after ADR-10.\n6 - [Monitor MM] Driver and vehicle assignment (OE-355, 356, 357, 361 and OE-694) only after ADR-5 acceptance on 02/12.\n\nOther fronts:\n7 - [Tech Support] OE-855, OE-857, OE-824, OE-591.\n\nWatch points:\n📌 Monthly Tech Meeting and Retrospective this sprint. Roger has 3 ADR reviews due on 04/12.\n⚠️ Freeze until 06/12, no production deploys.\n⚠️ Holidays: no national holiday in Brazil or Ecuador. Quito local holiday moved to Monday 07/12.",
-              "startDate": "2026-12-01T22:30:00.000Z",
-              "endDate": "2026-12-15T22:30:00.000Z"
-            }
-          ],
-          "assignee": {
-            "self": "https://shippify.atlassian.net/rest/api/3/user?accountId=712020%3Ad4f96918-6726-4cc8-b3df-143ed4028267",
-            "accountId": "712020:d4f96918-6726-4cc8-b3df-143ed4028267",
-            "emailAddress": "robson.dias@shippify.co",
-            "avatarUrls": {
-              "48x48": "https://secure.gravatar.com/avatar/791accfab122302e30c02d87cf1cf1cf?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRJ-0.png",
-              "24x24": "https://secure.gravatar.com/avatar/791accfab122302e30c02d87cf1cf1cf?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRJ-0.png",
-              "16x16": "https://secure.gravatar.com/avatar/791accfab122302e30c02d87cf1cf1cf?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRJ-0.png",
-              "32x32": "https://secure.gravatar.com/avatar/791accfab122302e30c02d87cf1cf1cf?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRJ-0.png"
-            },
-            "displayName": "Robson Dias Santana Junior",
-            "active": true,
-            "timeZone": "America/Sao_Paulo",
-            "accountType": "atlassian"
-          },
-          "priority": {
-            "self": "https://shippify.atlassian.net/rest/api/3/priority/3",
-            "iconUrl": "https://shippify.atlassian.net/images/icons/priorities/medium_new.svg",
-            "name": "Medium",
-            "id": "3"
-          },
-          "status": {
-            "self": "https://shippify.atlassian.net/rest/api/3/status/10565",
-            "description": "",
-            "iconUrl": "https://shippify.atlassian.net/",
-            "name": "CODE REVIEW",
-            "id": "10565",
-            "statusCategory": {
-              "self": "https://shippify.atlassian.net/rest/api/3/statuscategory/4",
-              "id": 4,
-              "key": "indeterminate",
-              "colorName": "yellow",
-              "name": "Em andamento"
-            }
-          }
-        },
-        "_rejCode": 1,
-        "_rejQA": 0,
-        "_touchQA": false,
-        "_touchCR": true
-      },
-      {
-        "id": "56438",
-        "key": "OE-834",
-        "fields": {
-          "summary": "[BE-1] Deliver ADR 11.11.3 (message storage) for the Middle Mile chat",
-          "customfield_10028": 3,
-          "issuetype": {
-            "self": "https://shippify.atlassian.net/rest/api/3/issuetype/10013",
-            "id": "10013",
-            "description": "Uma parte pequena e distinta do trabalho.",
-            "iconUrl": "https://shippify.atlassian.net/rest/api/2/universal_avatar/view/type/issuetype/avatar/10318?size=medium",
-            "name": "Tarefa",
-            "subtask": false,
-            "avatarId": 10318,
-            "hierarchyLevel": 0
-          },
-          "parent": {
-            "id": "50601",
-            "key": "OE-127",
-            "self": "https://shippify.atlassian.net/rest/api/3/issue/50601",
-            "fields": {
-              "summary": "[MM F3] Control Tower",
-              "status": {
-                "self": "https://shippify.atlassian.net/rest/api/3/status/10013",
-                "description": "",
-                "iconUrl": "https://shippify.atlassian.net/",
-                "name": "Tarefas pendentes",
-                "id": "10013",
-                "statusCategory": {
-                  "self": "https://shippify.atlassian.net/rest/api/3/statuscategory/2",
-                  "id": 2,
-                  "key": "new",
-                  "colorName": "blue-gray",
-                  "name": "Itens Pendentes"
-                }
-              },
-              "priority": {
-                "self": "https://shippify.atlassian.net/rest/api/3/priority/1",
-                "iconUrl": "https://shippify.atlassian.net/images/icons/priorities/highest_new.svg",
-                "name": "Highest",
-                "id": "1"
-              },
-              "issuetype": {
-                "self": "https://shippify.atlassian.net/rest/api/3/issuetype/10000",
-                "id": "10000",
-                "description": "Uma coleção de bugs, histórias e tarefas.",
-                "iconUrl": "https://shippify.atlassian.net/images/icons/issuetypes/epic.svg",
-                "name": "Epic",
-                "subtask": false,
-                "hierarchyLevel": 1
-              }
-            }
-          },
-          "customfield_10546": null,
-          "customfield_10548": 3,
-          "duedate": null,
-          "customfield_10020": [
-            {
-              "id": 1464,
-              "name": "Sprint 15",
-              "state": "active",
-              "boardId": 474,
-              "goal": "Main focus: get the Trip Planner ADRs approved and ship the Sprint 14 carryover to production after the freeze.\n\nSprint Goal:\n1 - [Trip Planner] ADR-9 EmiteAI and trip step model (OE-831) approved.\n2 - [Trip Planner] Planner home and data contract closed on fixtures (OE-821, OE-822).\n3 - [Trip Planner] Trip detail shell (OE-823) and Top tabs in UIKIT v2 (OE-856).\n4 - Sprint 14 carryover in production from 07/12: 22 pts waiting for deploy + 10.5 pts in code review.\n5 - [Control Tower] Rotogram data model in production after ADR-8 (OE-813); driver chat closed after ADR-10.\n6 - [Monitor MM] Driver and vehicle assignment (OE-355, 356, 357, 361 and OE-694) only after ADR-5 acceptance on 02/12.\n\nOther fronts:\n7 - [Tech Support] OE-855, OE-857, OE-824, OE-591.\n\nWatch points:\n📌 Monthly Tech Meeting and Retrospective this sprint. Roger has 3 ADR reviews due on 04/12.\n⚠️ Freeze until 06/12, no production deploys.\n⚠️ Holidays: no national holiday in Brazil or Ecuador. Quito local holiday moved to Monday 07/12.",
-              "startDate": "2026-12-01T22:30:00.000Z",
-              "endDate": "2026-12-15T22:30:00.000Z"
-            },
-            {
-              "id": 1460,
-              "name": "Sprint 14",
-              "state": "closed",
-              "boardId": 474,
-              "goal": "Sprint Goal:\n🎯 Focus: kick off the Middle Mile Trip Planner, frontend first.\n\n1 - [Trip Planner] Planner home (mock data): trip queues and what each trip is missing.\n2 - [Trip Planner] Trip step model and read contract defined (ADR).\n3 - [Trip Documents] EMITEAI: Amazon manifest vs. inbound trips decision (ADR review).\n4 - [Driver Chat] Message storage ADR, operator access policy and driver app flow review.\n5 - [Control Tower] KPI cards auto-refresh, persistent pagination and translated alert labels.\n6 - [Observability] New Relic → OpenTelemetry review in the web panel, with SRG.\n7 - [Support] Shipper parking refunds as compensation fee (not billed to clients) + support slot.\n8 - [CARRY-OVER] Operation Type filter, import date fallback, UIKIT lint/CI and XVC2 route fix.\n\n⚠️ Holiday: 20/11 (Brasil and Ecuador).\n⚠️ Planned absence: Raphael on Thursday 19/11.",
-              "startDate": "2026-11-17T22:00:00.000Z",
-              "endDate": "2026-12-01T23:00:00.000Z",
-              "completeDate": "2026-12-01T20:09:57.371Z"
-            }
-          ],
-          "assignee": {
-            "self": "https://shippify.atlassian.net/rest/api/3/user?accountId=712020%3Ad4f96918-6726-4cc8-b3df-143ed4028267",
-            "accountId": "712020:d4f96918-6726-4cc8-b3df-143ed4028267",
-            "emailAddress": "robson.dias@shippify.co",
-            "avatarUrls": {
-              "48x48": "https://secure.gravatar.com/avatar/791accfab122302e30c02d87cf1cf1cf?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRJ-0.png",
-              "24x24": "https://secure.gravatar.com/avatar/791accfab122302e30c02d87cf1cf1cf?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRJ-0.png",
-              "16x16": "https://secure.gravatar.com/avatar/791accfab122302e30c02d87cf1cf1cf?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRJ-0.png",
-              "32x32": "https://secure.gravatar.com/avatar/791accfab122302e30c02d87cf1cf1cf?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRJ-0.png"
-            },
-            "displayName": "Robson Dias Santana Junior",
-            "active": true,
-            "timeZone": "America/Sao_Paulo",
-            "accountType": "atlassian"
-          },
-          "priority": {
-            "self": "https://shippify.atlassian.net/rest/api/3/priority/3",
-            "iconUrl": "https://shippify.atlassian.net/images/icons/priorities/medium_new.svg",
-            "name": "Medium",
-            "id": "3"
-          },
-          "status": {
-            "self": "https://shippify.atlassian.net/rest/api/3/status/10565",
-            "description": "",
-            "iconUrl": "https://shippify.atlassian.net/",
-            "name": "CODE REVIEW",
-            "id": "10565",
-            "statusCategory": {
-              "self": "https://shippify.atlassian.net/rest/api/3/statuscategory/4",
-              "id": 4,
-              "key": "indeterminate",
-              "colorName": "yellow",
-              "name": "Em andamento"
-            }
-          }
-        },
-        "_rejCode": 0,
-        "_rejQA": 0,
-        "_touchQA": false,
-        "_touchCR": true
-      },
-      {
         "id": "56449",
         "key": "OE-836",
         "fields": {
@@ -1437,114 +1437,6 @@
         "_rejCode": 1,
         "_rejQA": 0,
         "_touchQA": true,
-        "_touchCR": true
-      },
-      {
-        "id": "56882",
-        "key": "OE-881",
-        "fields": {
-          "summary": "[MM3] Follow-up ADR-9 — Review of ADR 28.01 EmiteAI: Amazon manifest x inbound MM trips (Import)",
-          "customfield_10028": 2,
-          "issuetype": {
-            "self": "https://shippify.atlassian.net/rest/api/3/issuetype/10013",
-            "id": "10013",
-            "description": "Uma parte pequena e distinta do trabalho.",
-            "iconUrl": "https://shippify.atlassian.net/rest/api/2/universal_avatar/view/type/issuetype/avatar/10318?size=medium",
-            "name": "Tarefa",
-            "subtask": false,
-            "avatarId": 10318,
-            "hierarchyLevel": 0
-          },
-          "parent": {
-            "id": "55985",
-            "key": "OE-775",
-            "self": "https://shippify.atlassian.net/rest/api/3/issue/55985",
-            "fields": {
-              "summary": "[MM FASE 4] Trip Documents via EMITEAI",
-              "status": {
-                "self": "https://shippify.atlassian.net/rest/api/3/status/10013",
-                "description": "",
-                "iconUrl": "https://shippify.atlassian.net/",
-                "name": "Tarefas pendentes",
-                "id": "10013",
-                "statusCategory": {
-                  "self": "https://shippify.atlassian.net/rest/api/3/statuscategory/2",
-                  "id": 2,
-                  "key": "new",
-                  "colorName": "blue-gray",
-                  "name": "Itens Pendentes"
-                }
-              },
-              "priority": {
-                "self": "https://shippify.atlassian.net/rest/api/3/priority/3",
-                "iconUrl": "https://shippify.atlassian.net/images/icons/priorities/medium_new.svg",
-                "name": "Medium",
-                "id": "3"
-              },
-              "issuetype": {
-                "self": "https://shippify.atlassian.net/rest/api/3/issuetype/10000",
-                "id": "10000",
-                "description": "Uma coleção de bugs, histórias e tarefas.",
-                "iconUrl": "https://shippify.atlassian.net/images/icons/issuetypes/epic.svg",
-                "name": "Epic",
-                "subtask": false,
-                "hierarchyLevel": 1
-              }
-            }
-          },
-          "customfield_10546": null,
-          "customfield_10548": 2,
-          "duedate": null,
-          "customfield_10020": [
-            {
-              "id": 1464,
-              "name": "Sprint 15",
-              "state": "active",
-              "boardId": 474,
-              "goal": "Main focus: get the Trip Planner ADRs approved and ship the Sprint 14 carryover to production after the freeze.\n\nSprint Goal:\n1 - [Trip Planner] ADR-9 EmiteAI and trip step model (OE-831) approved.\n2 - [Trip Planner] Planner home and data contract closed on fixtures (OE-821, OE-822).\n3 - [Trip Planner] Trip detail shell (OE-823) and Top tabs in UIKIT v2 (OE-856).\n4 - Sprint 14 carryover in production from 07/12: 22 pts waiting for deploy + 10.5 pts in code review.\n5 - [Control Tower] Rotogram data model in production after ADR-8 (OE-813); driver chat closed after ADR-10.\n6 - [Monitor MM] Driver and vehicle assignment (OE-355, 356, 357, 361 and OE-694) only after ADR-5 acceptance on 02/12.\n\nOther fronts:\n7 - [Tech Support] OE-855, OE-857, OE-824, OE-591.\n\nWatch points:\n📌 Monthly Tech Meeting and Retrospective this sprint. Roger has 3 ADR reviews due on 04/12.\n⚠️ Freeze until 06/12, no production deploys.\n⚠️ Holidays: no national holiday in Brazil or Ecuador. Quito local holiday moved to Monday 07/12.",
-              "startDate": "2026-12-01T22:30:00.000Z",
-              "endDate": "2026-12-15T22:30:00.000Z"
-            }
-          ],
-          "assignee": {
-            "self": "https://shippify.atlassian.net/rest/api/3/user?accountId=712020%3A6283947b-4ee6-4aff-87da-3ee553995b21",
-            "accountId": "712020:6283947b-4ee6-4aff-87da-3ee553995b21",
-            "emailAddress": "raphael.souza.t@shippify.co",
-            "avatarUrls": {
-              "48x48": "https://secure.gravatar.com/avatar/2de6e0ca03f763dcc577931e45650622?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRS-5.png",
-              "24x24": "https://secure.gravatar.com/avatar/2de6e0ca03f763dcc577931e45650622?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRS-5.png",
-              "16x16": "https://secure.gravatar.com/avatar/2de6e0ca03f763dcc577931e45650622?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRS-5.png",
-              "32x32": "https://secure.gravatar.com/avatar/2de6e0ca03f763dcc577931e45650622?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRS-5.png"
-            },
-            "displayName": "Raphael Souza",
-            "active": true,
-            "timeZone": "America/New_York",
-            "accountType": "atlassian"
-          },
-          "priority": {
-            "self": "https://shippify.atlassian.net/rest/api/3/priority/3",
-            "iconUrl": "https://shippify.atlassian.net/images/icons/priorities/medium_new.svg",
-            "name": "Medium",
-            "id": "3"
-          },
-          "status": {
-            "self": "https://shippify.atlassian.net/rest/api/3/status/10565",
-            "description": "",
-            "iconUrl": "https://shippify.atlassian.net/",
-            "name": "CODE REVIEW",
-            "id": "10565",
-            "statusCategory": {
-              "self": "https://shippify.atlassian.net/rest/api/3/statuscategory/4",
-              "id": 4,
-              "key": "indeterminate",
-              "colorName": "yellow",
-              "name": "Em andamento"
-            }
-          }
-        },
-        "_rejCode": 0,
-        "_rejQA": 0,
-        "_touchQA": false,
         "_touchCR": true
       },
       {
@@ -2540,6 +2432,115 @@
       }
     ],
     "done": [
+      {
+        "id": "56882",
+        "key": "OE-881",
+        "fields": {
+          "summary": "[MM3] Follow-up ADR-9 — Review of ADR 28.01 EmiteAI: Amazon manifest x inbound MM trips (Import)",
+          "customfield_10028": 2,
+          "issuetype": {
+            "self": "https://shippify.atlassian.net/rest/api/3/issuetype/10013",
+            "id": "10013",
+            "description": "Uma parte pequena e distinta do trabalho.",
+            "iconUrl": "https://shippify.atlassian.net/rest/api/2/universal_avatar/view/type/issuetype/avatar/10318?size=medium",
+            "name": "Tarefa",
+            "subtask": false,
+            "avatarId": 10318,
+            "hierarchyLevel": 0
+          },
+          "parent": {
+            "id": "55985",
+            "key": "OE-775",
+            "self": "https://shippify.atlassian.net/rest/api/3/issue/55985",
+            "fields": {
+              "summary": "[MM FASE 4] Trip Documents via EMITEAI",
+              "status": {
+                "self": "https://shippify.atlassian.net/rest/api/3/status/10013",
+                "description": "",
+                "iconUrl": "https://shippify.atlassian.net/",
+                "name": "Tarefas pendentes",
+                "id": "10013",
+                "statusCategory": {
+                  "self": "https://shippify.atlassian.net/rest/api/3/statuscategory/2",
+                  "id": 2,
+                  "key": "new",
+                  "colorName": "blue-gray",
+                  "name": "Itens Pendentes"
+                }
+              },
+              "priority": {
+                "self": "https://shippify.atlassian.net/rest/api/3/priority/3",
+                "iconUrl": "https://shippify.atlassian.net/images/icons/priorities/medium_new.svg",
+                "name": "Medium",
+                "id": "3"
+              },
+              "issuetype": {
+                "self": "https://shippify.atlassian.net/rest/api/3/issuetype/10000",
+                "id": "10000",
+                "description": "Uma coleção de bugs, histórias e tarefas.",
+                "iconUrl": "https://shippify.atlassian.net/images/icons/issuetypes/epic.svg",
+                "name": "Epic",
+                "subtask": false,
+                "hierarchyLevel": 1
+              }
+            }
+          },
+          "customfield_10546": null,
+          "customfield_10548": 2,
+          "resolutiondate": null,
+          "customfield_10020": [
+            {
+              "id": 1464,
+              "name": "Sprint 15",
+              "state": "active",
+              "boardId": 474,
+              "goal": "Main focus: get the Trip Planner ADRs approved and ship the Sprint 14 carryover to production after the freeze.\n\nSprint Goal:\n1 - [Trip Planner] ADR-9 EmiteAI and trip step model (OE-831) approved.\n2 - [Trip Planner] Planner home and data contract closed on fixtures (OE-821, OE-822).\n3 - [Trip Planner] Trip detail shell (OE-823) and Top tabs in UIKIT v2 (OE-856).\n4 - Sprint 14 carryover in production from 07/12: 22 pts waiting for deploy + 10.5 pts in code review.\n5 - [Control Tower] Rotogram data model in production after ADR-8 (OE-813); driver chat closed after ADR-10.\n6 - [Monitor MM] Driver and vehicle assignment (OE-355, 356, 357, 361 and OE-694) only after ADR-5 acceptance on 02/12.\n\nOther fronts:\n7 - [Tech Support] OE-855, OE-857, OE-824, OE-591.\n\nWatch points:\n📌 Monthly Tech Meeting and Retrospective this sprint. Roger has 3 ADR reviews due on 04/12.\n⚠️ Freeze until 06/12, no production deploys.\n⚠️ Holidays: no national holiday in Brazil or Ecuador. Quito local holiday moved to Monday 07/12.",
+              "startDate": "2026-12-01T22:30:00.000Z",
+              "endDate": "2026-12-15T22:30:00.000Z"
+            }
+          ],
+          "assignee": {
+            "self": "https://shippify.atlassian.net/rest/api/3/user?accountId=712020%3A6283947b-4ee6-4aff-87da-3ee553995b21",
+            "accountId": "712020:6283947b-4ee6-4aff-87da-3ee553995b21",
+            "emailAddress": "raphael.souza.t@shippify.co",
+            "avatarUrls": {
+              "48x48": "https://secure.gravatar.com/avatar/2de6e0ca03f763dcc577931e45650622?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRS-5.png",
+              "24x24": "https://secure.gravatar.com/avatar/2de6e0ca03f763dcc577931e45650622?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRS-5.png",
+              "16x16": "https://secure.gravatar.com/avatar/2de6e0ca03f763dcc577931e45650622?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRS-5.png",
+              "32x32": "https://secure.gravatar.com/avatar/2de6e0ca03f763dcc577931e45650622?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FRS-5.png"
+            },
+            "displayName": "Raphael Souza",
+            "active": true,
+            "timeZone": "America/New_York",
+            "accountType": "atlassian"
+          },
+          "priority": {
+            "self": "https://shippify.atlassian.net/rest/api/3/priority/3",
+            "iconUrl": "https://shippify.atlassian.net/images/icons/priorities/medium_new.svg",
+            "name": "Medium",
+            "id": "3"
+          },
+          "updated": "2026-12-11T15:19:55.730-0500",
+          "status": {
+            "self": "https://shippify.atlassian.net/rest/api/3/status/10294",
+            "description": "",
+            "iconUrl": "https://shippify.atlassian.net/images/icons/status_generic.gif",
+            "name": "Concluído",
+            "id": "10294",
+            "statusCategory": {
+              "self": "https://shippify.atlassian.net/rest/api/3/statuscategory/3",
+              "id": 3,
+              "key": "done",
+              "colorName": "green",
+              "name": "Itens concluídos"
+            }
+          }
+        },
+        "_rejCode": 0,
+        "_rejQA": 0,
+        "_touchQA": false,
+        "_touchCR": true
+      },
       {
         "id": "56881",
         "key": "OE-880",
@@ -3961,7 +3962,7 @@
             "name": "Medium",
             "id": "3"
           },
-          "updated": "2026-12-11T09:07:20.460-0500",
+          "updated": "2026-12-11T11:55:38.391-0500",
           "status": {
             "self": "https://shippify.atlassian.net/rest/api/3/status/10294",
             "description": "",
@@ -4081,7 +4082,7 @@
             "name": "Medium",
             "id": "3"
           },
-          "updated": "2026-12-11T09:07:27.562-0500",
+          "updated": "2026-12-11T11:55:43.970-0500",
           "status": {
             "self": "https://shippify.atlassian.net/rest/api/3/status/10294",
             "description": "",
@@ -4441,7 +4442,7 @@
             "name": "Medium",
             "id": "3"
           },
-          "updated": "2026-12-11T09:07:30.703-0500",
+          "updated": "2026-12-11T11:55:45.976-0500",
           "status": {
             "self": "https://shippify.atlassian.net/rest/api/3/status/10294",
             "description": "",
@@ -4669,7 +4670,7 @@
             "name": "Medium",
             "id": "3"
           },
-          "updated": "2026-12-11T09:07:42.171-0500",
+          "updated": "2026-12-11T11:55:55.098-0500",
           "status": {
             "self": "https://shippify.atlassian.net/rest/api/3/status/10294",
             "description": "",
@@ -4788,7 +4789,7 @@
             "name": "High",
             "id": "2"
           },
-          "updated": "2026-12-11T09:07:30.245-0500",
+          "updated": "2026-12-11T11:55:45.469-0500",
           "status": {
             "self": "https://shippify.atlassian.net/rest/api/3/status/10294",
             "description": "",
@@ -4907,7 +4908,7 @@
             "name": "Medium",
             "id": "3"
           },
-          "updated": "2026-12-11T09:07:33.361-0500",
+          "updated": "2026-12-11T11:55:46.878-0500",
           "status": {
             "self": "https://shippify.atlassian.net/rest/api/3/status/10294",
             "description": "",
@@ -5263,7 +5264,7 @@
             "name": "Medium",
             "id": "3"
           },
-          "updated": "2026-12-11T09:07:36.857-0500",
+          "updated": "2026-12-11T11:55:50.705-0500",
           "status": {
             "self": "https://shippify.atlassian.net/rest/api/3/status/10294",
             "description": "",
@@ -5500,7 +5501,7 @@
             "name": "Medium",
             "id": "3"
           },
-          "updated": "2026-12-11T09:07:37.685-0500",
+          "updated": "2026-12-11T11:55:53.117-0500",
           "status": {
             "self": "https://shippify.atlassian.net/rest/api/3/status/10294",
             "description": "",
@@ -5609,7 +5610,7 @@
             "name": "Medium",
             "id": "3"
           },
-          "updated": "2026-12-11T10:05:06.489-0500",
+          "updated": "2026-12-12T02:19:19.682-0500",
           "status": {
             "self": "https://shippify.atlassian.net/rest/api/3/status/10294",
             "description": "",
@@ -6362,7 +6363,7 @@
             "name": "Medium",
             "id": "3"
           },
-          "updated": "2026-12-11T09:07:24.371-0500",
+          "updated": "2026-12-11T11:55:39.988-0500",
           "status": {
             "self": "https://shippify.atlassian.net/rest/api/3/status/10294",
             "description": "",
