@@ -1,6 +1,6 @@
 {
   "generatedAt": null,
-  "jiraGeneratedAt": "2026-12-13T10:10:07.093Z",
+  "jiraGeneratedAt": "2026-12-14T01:51:17.396Z",
   "_nota": "Repositorio publico: sem dados pessoais. Apenas Jira, preenchido pelo GitHub Action.",
   "jira": {
     "active": [
@@ -5610,7 +5610,7 @@
             "name": "Medium",
             "id": "3"
           },
-          "updated": "2026-12-13T05:08:20.069-0500",
+          "updated": "2026-12-13T20:08:07.820-0500",
           "status": {
             "self": "https://shippify.atlassian.net/rest/api/3/status/10294",
             "description": "",
